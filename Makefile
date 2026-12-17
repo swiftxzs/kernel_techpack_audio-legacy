@@ -1,3 +1,4 @@
+subdir-ccflags-y += -I$(srctree)/techpack/audio-legacy -I$(srctree)/techpack/audio-legacy/include -I$(srctree)/drivers/pinctrl -I$(srctree)/drivers/base/regmap
 ifneq ($(CONFIG_TECHPACK_AUDIO_DISABLE),y)
 # auto-detect subdirs
 ifeq ($(CONFIG_ARCH_SDXPOORWILLS),y)
